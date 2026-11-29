@@ -1,4 +1,4 @@
-# whatsupin-ai
+# Whatsupin.ai
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-whatsupin-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://whatsupin.ai/
+Whatsupin.ai provides free, city‑specific event calendars that aggregate public listings from venues, museums, libraries, community groups and more. Users can browse events by date, category, neighborhood or price, and developers can access read‑only APIs and an MCP server for AI assistants without authentication. The service operates across dozens of U.S. and international cities, offering a searchable, ad‑free experience and a privacy‑focused approach.
+
+**Areas:** Events · Calendar · AI Assistant
+
+## Whatsupin.ai on APIs.io
+
+Everything profiled for Whatsupin.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/whatsupin-ai/](https://apis.io/providers/whatsupin-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Whatsupin.ai Cities.json API](https://apis.io/apis/whatsupin-ai/whatsupin-ai-cities-json-api/) — The Cities.json API from Whatsupin.ai — 1 operation(s) for cities.json.
+- [Whatsupin.ai Llms.txt API](https://apis.io/apis/whatsupin-ai/whatsupin-ai-llms-txt-api/) — The Llms.txt API from Whatsupin.ai — 1 operation(s) for llms.txt.
+- [Whatsupin.ai Search API](https://apis.io/apis/whatsupin-ai/whatsupin-ai-search-api/) — The Search API from Whatsupin.ai — 1 operation(s) for search.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Whatsupin.ai Agentic Access](https://apis.io/agentic-access/whatsupin-ai/whatsupin-ai-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [City](https://apis.io/schemas/whatsupin-ai/whatsupin-ai-city/)
+- [SearchResult](https://apis.io/schemas/whatsupin-ai/whatsupin-ai-search-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Whatsupin Ai Context](https://apis.io/jsonld/whatsupin-ai/whatsupin-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Whatsupin.ai API Rules](https://apis.io/rules/whatsupin-ai/whatsupin-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Whatsupin.ai Authentication](https://apis.io/security/whatsupin-ai/whatsupin-ai-authentication/)
+- [Whatsupin.ai Domain Security](https://apis.io/security/whatsupin-ai/whatsupin-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Whatsupin.ai Plans Pricing](https://apis.io/plans/whatsupin-ai/whatsupin-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://whatsupin.ai/)
+- [Documentation](https://whatsupin.ai/developers/)
+- [Getting started](https://whatsupin.ai/agents/)
+- [API reference](https://whatsupin.ai/openapi.json)
+- [Pricing](https://whatsupin.ai/pricing.md)
+- [Terms of service](https://whatsupin.ai/terms/)
+- [Privacy policy](https://whatsupin.ai/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 46.6** — developing · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 49.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 50.5 |
+
+**Agent readiness 42.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/whatsupin-ai/](https://apis.io/providers/whatsupin-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Whatsupin.ai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/whatsupin-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
